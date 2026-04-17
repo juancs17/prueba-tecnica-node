@@ -37,7 +37,7 @@ src/
 ### 1. Clonar e instalar dependencias
 
 ```bash
-git clone https://github.com/tu-usuario/pokeapi-backend.git
+git clone https://github.com/juancs17/prueba-tecnica-node.git
 cd pokeapi-backend
 npm install
 ```
